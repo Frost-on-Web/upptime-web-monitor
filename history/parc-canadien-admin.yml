@@ -1,7 +1,7 @@
 url: https://admin.parccanadien.com/api/echo
-status: down
-code: 502
-responseTime: 591
-lastUpdated: 2026-12-18T23:58:23.624Z
+status: up
+code: 200
+responseTime: 408
+lastUpdated: 2026-12-19T00:27:01.197Z
 startTime: 2025-06-04T00:56:32.755Z
 generator: Upptime <https://github.com/upptime/upptime>

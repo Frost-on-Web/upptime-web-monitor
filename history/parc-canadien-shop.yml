@@ -1,7 +1,7 @@
 url: https://shop.parccanadien.com
-status: up
-code: 200
-responseTime: 710
-lastUpdated: 2026-12-25T23:08:35.897Z
+status: down
+code: 502
+responseTime: 362
+lastUpdated: 2026-12-26T01:40:09.755Z
 startTime: 2025-06-04T00:23:38.703Z
 generator: Upptime <https://github.com/upptime/upptime>

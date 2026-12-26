@@ -59,16 +59,16 @@
     "url": "https://shop.parccanadien.com",
     "icon": "https://icons.duckduckgo.com/ip3/shop.parccanadien.com.ico",
     "slug": "parc-canadien-shop",
-    "status": "down",
+    "status": "up",
     "uptime": "99.72%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "99.93%",
-    "uptimeYear": "99.57%",
+    "uptimeDay": "98.86%",
+    "uptimeWeek": "99.84%",
+    "uptimeMonth": "99.90%",
+    "uptimeYear": "99.56%",
     "time": 631,
-    "timeDay": 536,
+    "timeDay": 579,
     "timeWeek": 669,
-    "timeMonth": 630,
+    "timeMonth": 631,
     "timeYear": 630,
     "dailyMinutesDown": {
       "2026-02-06": 43,
@@ -82,7 +82,7 @@
       "2026-10-02": 1290,
       "2026-12-19": 27,
       "2026-12-18": 2,
-      "2026-12-26": 1
+      "2026-12-26": 16
     }
   },
   {
@@ -154,7 +154,7 @@
     "timeMonth": 0,
     "timeYear": 534,
     "dailyMinutesDown": {
-      "2026-12-26": 101,
+      "2026-12-26": 117,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
@@ -205,7 +205,7 @@
     "timeMonth": 70,
     "timeYear": 166,
     "dailyMinutesDown": {
-      "2026-12-26": 101,
+      "2026-12-26": 117,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
